@@ -1,0 +1,241 @@
+========================================================
+  STUDENT ACADEMIC MANAGEMENT SYSTEM  (OOP v4.0)
+  5 student(s) loaded
+========================================================
+
+============ MAIN MENU ============
+ 1. Add student
+ 2. Search student
+ 3. Update student
+ 4. Delete student
+ 5. Enter marks
+ 6. Record attendance
+ 7. Display all students
+ 8. Generate report card
+ 9. Class summary
+10. Attendance report
+ 0. Save and exit
+
+Enter choice: Undergraduate Asha Rao (CS101) - CSE, Semester 3
+Undergraduate Rahul Verma (CS102) - CSE, Semester 3
+Postgraduate Vikram Joshi (CS501) - CSE, Semester 2 [Research track]
+Postgraduate Sana Khan (CS502) - CSE, Semester 2 [Research track]
+Undergraduate Meera Iyer (EC201) - ECE, Semester 3
+
+============ MAIN MENU ============
+ 1. Add student
+ 2. Search student
+ 3. Update student
+ 4. Delete student
+ 5. Enter marks
+ 6. Record attendance
+ 7. Display all students
+ 8. Generate report card
+ 9. Class summary
+10. Attendance report
+ 0. Save and exit
+
+Enter choice: CLASS SUMMARY
+========================================================
+Total students : 5
+Class average  : 76.32
+Topper         : Asha Rao
+
+Subject averages:
+  Mathematics       : 76.2
+  Physics           : 76.4
+  Programming       : 77.0
+  English           : 75.6
+  Data Structures   : 76.4
+
+Students (polymorphic grading):
+  CS101  Undergraduate Asha Rao            91.8  A+
+  CS102  Undergraduate Rahul Verma         57.8  D
+  CS501  Postgraduate  Vikram Joshi        87.8  A
+  CS502  Postgraduate  Sana Khan           63.2  D
+  EC201  Undergraduate Meera Iyer          81.0  A
+
+============ MAIN MENU ============
+ 1. Add student
+ 2. Search student
+ 3. Update student
+ 4. Delete student
+ 5. Enter marks
+ 6. Record attendance
+ 7. Display all students
+ 8. Generate report card
+ 9. Class summary
+10. Attendance report
+ 0. Save and exit
+
+Enter choice: ATTENDANCE REPORT
+========================================================
+  CS101  Asha Rao          10/10 (100.0%)    Eligible
+  CS102  Rahul Verma       7/10 (70.0%)      Shortage
+  CS501  Vikram Joshi      10/10 (100.0%)    Eligible
+  CS502  Sana Khan         6/10 (60.0%)      Shortage
+  EC201  Meera Iyer        9/10 (90.0%)      Eligible
+
+============ MAIN MENU ============
+ 1. Add student
+ 2. Search student
+ 3. Update student
+ 4. Delete student
+ 5. Enter marks
+ 6. Record attendance
+ 7. Display all students
+ 8. Generate report card
+ 9. Class summary
+10. Attendance report
+ 0. Save and exit
+
+Enter choice: Roll number or part of a name: Postgraduate Vikram Joshi (CS501) - CSE, Semester 2 [Research track]
+
+============ MAIN MENU ============
+ 1. Add student
+ 2. Search student
+ 3. Update student
+ 4. Delete student
+ 5. Enter marks
+ 6. Record attendance
+ 7. Display all students
+ 8. Generate report card
+ 9. Class summary
+10. Attendance report
+ 0. Save and exit
+
+Enter choice: Roll number:   MA101: Mathematics
+  PH101: Physics
+  CS101: Programming
+  EN101: English
+  CS102: Data Structures
+Subject code: Marks: Marks saved.
+
+============ MAIN MENU ============
+ 1. Add student
+ 2. Search student
+ 3. Update student
+ 4. Delete student
+ 5. Enter marks
+ 6. Record attendance
+ 7. Display all students
+ 8. Generate report card
+ 9. Class summary
+10. Attendance report
+ 0. Save and exit
+
+Enter choice: Roll number:   MA101: Mathematics
+  PH101: Physics
+  CS101: Programming
+  EN101: English
+  CS102: Data Structures
+Subject code: Marks: [error] Marks must be between 0 and 100, got 150.
+
+============ MAIN MENU ============
+ 1. Add student
+ 2. Search student
+ 3. Update student
+ 4. Delete student
+ 5. Enter marks
+ 6. Record attendance
+ 7. Display all students
+ 8. Generate report card
+ 9. Class summary
+10. Attendance report
+ 0. Save and exit
+
+Enter choice: Roll number: Date (YYYY-MM-DD): Status (P/A): Attendance recorded.
+
+============ MAIN MENU ============
+ 1. Add student
+ 2. Search student
+ 3. Update student
+ 4. Delete student
+ 5. Enter marks
+ 6. Record attendance
+ 7. Display all students
+ 8. Generate report card
+ 9. Class summary
+10. Attendance report
+ 0. Save and exit
+
+Enter choice: Roll number: Date (YYYY-MM-DD): Status (P/A): [error] Invalid date '2026-02-30'. Use the format YYYY-MM-DD.
+
+============ MAIN MENU ============
+ 1. Add student
+ 2. Search student
+ 3. Update student
+ 4. Delete student
+ 5. Enter marks
+ 6. Record attendance
+ 7. Display all students
+ 8. Generate report card
+ 9. Class summary
+10. Attendance report
+ 0. Save and exit
+
+Enter choice: Roll number: New name (Enter to skip): New department (Enter to skip): New semester (Enter to skip): Record updated.
+
+============ MAIN MENU ============
+ 1. Add student
+ 2. Search student
+ 3. Update student
+ 4. Delete student
+ 5. Enter marks
+ 6. Record attendance
+ 7. Display all students
+ 8. Generate report card
+ 9. Class summary
+10. Attendance report
+ 0. Save and exit
+
+Enter choice: Roll number: ==================================================
+  REPORT CARD - Undergraduate
+==================================================
+Roll Number : CS101
+Name        : Asha Rao
+Department  : CSE   Semester: 4
+--------------------------------------------------
+  Programming                   90
+  Data Structures               94
+  English                       88
+  Mathematics                   99
+  Physics                       95
+--------------------------------------------------
+Average     : 93.2
+Grade       : A+
+Result      : PASS (minimum 40 in each subject)
+--------------------------------------------------
+Attendance  : 11/11 (100.0%) - Eligible
+==================================================
+Saved to /home/claude/student-record-academic-management-system/unit4_oop/reports/CS101_report.txt
+
+============ MAIN MENU ============
+ 1. Add student
+ 2. Search student
+ 3. Update student
+ 4. Delete student
+ 5. Enter marks
+ 6. Record attendance
+ 7. Display all students
+ 8. Generate report card
+ 9. Class summary
+10. Attendance report
+ 0. Save and exit
+
+Enter choice: Invalid choice. Please enter a number from the menu.
+
+============ MAIN MENU ============
+ 1. Add student
+ 2. Search student
+ 3. Update student
+ 4. Delete student
+ 5. Enter marks
+ 6. Record attendance
+ 7. Display all students
+ 8. Generate report card
+ 9. Class summary
+10. Attendance report
+ 0. Save and exit
+
+Enter choice: Data saved. Goodbye!
